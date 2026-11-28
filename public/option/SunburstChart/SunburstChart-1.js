@@ -1,5 +1,10 @@
 const option = {
     theme: 'light',
+    series: {
+        labelLayout: {
+            hideOverlap: true
+        }
+    },
     data: [
         {
             name: 'Grandpa',
