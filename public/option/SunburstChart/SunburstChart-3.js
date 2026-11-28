@@ -1,6 +1,9 @@
 const option = {
     theme: 'light',
     series: {
+        labelLayout: {
+            hideOverlap: true
+        },
         label: {
             rotate: 'radial'
         },
